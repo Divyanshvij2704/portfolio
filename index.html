@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Divyansh Vij - Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="sidebar">
+
+    <h2>Divyansh Vij</h2>
+    <p class="role">Full Stack Developer</p>
+
+    <div class="info">
+      <p><strong>Email:</strong><br>divyanshvij2704@gmail.com</p>
+      <p><strong>Phone:</strong><br>9068416416</p>
+      <p><strong>Location:</strong><br>India</p>
+    </div>
+
+  </aside>
+
+  <!-- RIGHT MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- Navigation Tabs -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="about">About</button>
+      <button class="tab-btn" data-tab="projects">Projects</button>
+      <button class="tab-btn" data-tab="contact">Contact</button>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="tab-content active">
+  <h3>About Me</h3>
+  <p>
+    I am a third-year Electrical and Computer Engineering student at MIT-WPU, Pune, with strong interests in electric mobility, ADAS, and intelligent automation. I focus on integrating software and electrical systems to build efficient, safe, and future-ready solutions.
+  </p>
+
+  <h4>Skills</h4>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Git</span>
+    <span>MATLAB</span>
+    <span>Simulink</span>
+  </div>
+</section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="tab-content">
+      <h3>Projects</h3>
+
+      <div class="project-card">
+        <h4>Portfolio Website</h4>
+        <p>Responsive portfolio website developed using HTML, CSS, and JavaScript.</p>
+      </div>
+
+      <div class="project-card">
+        <h4>Student Database System</h4>
+        <p>C-based application for efficient student record management.</p>
+      </div>
+
+      <div class="project-card">
+        <h4>EV Digital Twin</h4>
+        <p>MATLAB-based simulation model to analyze electric vehicle performance parameters.</p>
+      </div>
+
+      <div class="project-card">
+        <h4>ADAS Integrated Dynamic EV Model</h4>
+        <p>
+          Developed an ADAS-integrated dynamic electric vehicle model to evaluate safety performance and energy efficiency under varied driving conditions.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="tab-content">
+      <h3>Contact Me</h3>
+
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+        <p id="errorMsg"></p>
+      </form>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
